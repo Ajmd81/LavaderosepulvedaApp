@@ -1,0 +1,49 @@
+# Gradle
+.gradle/
+/local.properties
+/.idea/workspace.xml
+/.idea/libraries
+/.idea/caches
+/.idea/modules.xml
+/.idea/misc.xml
+.DS_Store
+/build
+/captures
+
+# Android Studio
+*.iml
+.idea/
+.gradle
+local.properties
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build folder generated in Android Studio 2.2 and later
+.externalNativeBuild
+.cxx/
+
+# Log Files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+

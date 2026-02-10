@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Lavadero Sepúlveda</string>
+    
+    <!-- Auth Screen -->
+    <string name="auth_welcome">Bienvenido</string>
+    <string name="auth_subtitle">Ingresa tu número de teléfono para ver tus citas</string>
+    <string name="auth_phone_label">Número de teléfono</string>
+    <string name="auth_phone_placeholder">Ej: 612345678</string>
+    <string name="auth_continue">Continuar</string>
+    <string name="auth_privacy">Tus datos están seguros y solo se usan para consultar tus citas</string>
+    <string name="auth_error">Por favor ingresa un número válido</string>
+    
+    <!-- Citas Screen -->
+    <string name="citas_title">Mis Citas</string>
+    <string name="citas_sync">Sincronizar</string>
+    <string name="citas_logout">Cerrar sesión</string>
+    <string name="citas_add">Nueva cita</string>
+    <string name="citas_loading">Cargando citas…</string>
+    <string name="citas_futuras">Próximas Citas</string>
+    <string name="citas_historial">Historial</string>
+    <string name="citas_empty_title">No tienes citas</string>
+    <string name="citas_empty_subtitle">Pulsa el botón + para crear una nueva cita</string>
+    
+    <!-- Detalle Screen -->
+    <string name="detalle_title">Detalle de Cita</string>
+    <string name="detalle_estado">Estado</string>
+    <string name="detalle_fecha_hora">Fecha y Hora</string>
+    <string name="detalle_servicio">Servicio</string>
+    <string name="detalle_vehiculo">Vehículo</string>
+    <string name="detalle_cliente">Datos del Cliente</string>
+    <string name="detalle_observaciones">Observaciones</string>
+    <string name="detalle_cancelar">Cancelar Cita</string>
+    <string name="detalle_duracion">Duración: %d min</string>
+    <string name="detalle_precio">Precio:</string>
+    <string name="detalle_matricula">Matrícula</string>
+    <string name="detalle_marca">Marca</string>
+    <string name="detalle_modelo">Modelo</string>
+    <string name="detalle_nombre">Nombre</string>
+    <string name="detalle_telefono">Teléfono</string>
+    <string name="detalle_email">Email</string>
+    
+    <!-- Estados -->
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_confirmada">Confirmada</string>
+    <string name="estado_en_proceso">En Proceso</string>
+    <string name="estado_completada">Completada</string>
+    <string name="estado_cancelada">Cancelada</string>
+    <string name="estado_no_asistio">No Asistió</string>
+    
+    <!-- Dialogs -->
+    <string name="dialog_cancel_title">Cancelar Cita</string>
+    <string name="dialog_cancel_message">¿Estás seguro de que deseas cancelar esta cita?</string>
+    <string name="dialog_cancel_confirm">Sí, cancelar</string>
+    <string name="dialog_cancel_dismiss">No</string>
+    
+    <!-- Errors -->
+    <string name="error_connection">Error de conexión</string>
+    <string name="error_no_internet">No hay conexión a internet. Mostrando datos guardados.</string>
+    <string name="error_retry">Reintentar</string>
+    <string name="error_unknown">Error desconocido</string>
+</resources>
